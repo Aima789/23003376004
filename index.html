@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My CV</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: white; 
+        }
+ .page {
+    width: 210mm;
+    margin: auto;
+    background: white;
+    padding-bottom: 20px; 
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        .header {
+            background-color: white; 
+            padding: 20px 25px 10px 25px; 
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        .header h3 {
+            margin: 3px 0;
+            color: black;
+            font-weight: normal;
+        }
+
+        .header p {
+            font-size: 14px;
+            line-height: 1.5;
+            margin: 5px 0;
+        }
+
+        .contact {
+            background-color: black;
+            color: white;
+            padding: 8px 10px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        .contact i {
+            margin-right: 5px;
+            color: white; 
+        }
+
+        .contact span {
+            margin: 0 10px;
+        }
+
+        .container {
+            display: flex;
+            padding: 10px 20px 20px 20px; 
+        }
+
+        .left {
+            width: 60%;
+            padding: 0 15px 15px 15px; 
+        }
+
+        .right {
+            width: 40%;
+            padding: 0 15px 15px 15px; 
+        }
+
+
+        h2 {
+            margin-top: 20px;
+            margin-bottom: 8px;
+            font-size: 18px;
+        }
+
+        p {
+            font-size: 14px;
+            line-height: 1.5;
+            margin: 5px 0;
+        }
+
+        .desc {
+            color: #777;
+        }
+
+        .skill, .interest {
+            display: inline-block;
+            background-color: #ddd;
+            padding: 6px 10px;
+            margin: 5px 5px 5px 0;
+            border-radius: 6px;
+            font-size: 13px;
+        }
+
+        .languages {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .lang-box {
+            width: 30%;
+        }
+
+        .lang-box p {
+            margin: 3px 0;
+            font-size: 13px;
+            color: #555;
+        }
+
+        @media print {
+            body {
+                background: none;
+            }
+
+            .page {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="page">
+
+    <div class="header">
+        <h1>Aima Anjum</h1>
+        <h3>AI Undergraduate</h3>
+        <p>
+            Undergraduate BS Artificial Intelligence student with a passion for solving real-world problems using data and intelligent systems. Skilled in analytical thinking, eager to learn, and driven to turn ideas into impactful solutions.
+        </p>
+    </div>
+
+    <div class="contact">
+        <span><i class="fas fa-envelope"></i> aimaay058@gmail.com</span>
+        <span><i class="fas fa-mobile-alt"></i> +923277745157</span>
+        <span><i class="fas fa-map-marker-alt"></i> Sialkot, Pakistan</span>
+    </div>
+
+    <div class="container">
+
+        <div class="left">
+            <h2>Education</h2>
+            <p><b>BS Artificial Intelligence</b><br>
+            University of Management and Technology (UMT)</p>
+
+            <h2>Projects</h2>
+
+            <p><b>Fake News Detection</b><br>
+            Developer<br>
+            <span class="desc">
+            Developed a machine learning model to identify fake news using text analysis and classification techniques. Improved accuracy through data preprocessing and feature engineering.
+            </span></p>
+
+            <p><b>Airline Database System</b><br>
+            Developer<br>
+            <span class="desc">
+            Designed and managed a relational database for airline operations including flights, passengers, and bookings. Ensured efficient data retrieval using SQL queries.
+            </span></p>
+
+            <p><b>Bank Management System</b><br>
+            Developer<br>
+            <span class="desc">
+            Built a system to handle customer accounts, transactions, and records securely. Implemented core banking functionalities with a focus on data integrity.
+            </span></p>
+
+            <p><b>Cybercrime RAG System</b><br>
+            Developer<br>
+            <span class="desc">
+            Developed a Retrieval-Augmented Generation (RAG) system to analyze and respond to cybercrime-related queries. Integrated data retrieval with AI models for accurate insights.
+            </span></p>
+        </div>
+
+        <div class="right">
+            <h2>Skills</h2>
+            <span class="skill">Python</span>
+            <span class="skill">Assembly</span>
+            <span class="skill">SQL</span>
+            <span class="skill">HTML & CSS</span>
+            <span class="skill">C++</span>
+            <span class="skill">Machine Learning</span>
+            <span class="skill">RAG</span>
+            <span class="skill">NLP</span>
+
+            <h2>Certificates</h2>
+            <p><b>Softskill Training</b><br>OEC and ICMPD</p>
+            <p><b>SQL Intermediate</b><br>Hackathon</p>
+
+            <h2>Languages</h2>
+            <div class="languages">
+                <div class="lang-box">
+                    <b>English</b>
+                    <p>Professional Working Proficiency</p>
+                </div>
+                <div class="lang-box">
+                    <b>Urdu</b>
+                    <p>Native or Bilingual Proficiency</p>
+                </div>
+                <div class="lang-box">
+                    <b>Sign Language</b>
+                    <p>Elementary Proficiency</p>
+                </div>
+            </div>
+
+            <h2>Interests</h2>
+            <span class="interest">Coding Challenges</span>
+            <span class="interest">Reading</span>
+            <span class="interest">Case Studies</span>
+            <span class="interest">Sleeping</span>
+            <span class="interest">Formula 1</span>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
